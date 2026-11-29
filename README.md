@@ -6,7 +6,7 @@ A modern, dynamic portfolio website showcasing my work as a Software Developer a
 
 - **Modern Design**: Responsive design with dark/light mode toggle
 - **Dynamic Content**: Firebase integration for real-time content management
-- **Social Integration**: Live feeds from LinkedIn and Threads
+- **Social Integration**: Links to LinkedIn and Instagram profiles
 - **Interactive Animations**: GSAP and AOS animations for smooth user experience
 - **Contact Management**: Firebase-powered contact form with email notifications
 - **Performance Optimized**: Lazy loading, code splitting, and PWA capabilities
@@ -14,7 +14,7 @@ A modern, dynamic portfolio website showcasing my work as a Software Developer a
 
 ## 🚀 Live Demo
 
-**Production Site**: [https://sunny-cucurucho-407683.netlify.app](https://sunny-cucurucho-407683.netlify.app)
+**Production Site**: [https://mrinmoysonowal.github.io/](https://mrinmoysonowal.github.io/)
 
 ## 🛠️ Tech Stack
 
@@ -35,8 +35,6 @@ A modern, dynamic portfolio website showcasing my work as a Software Developer a
 - **Netlify** (Hosting & Deployment)
 
 ### APIs & Integrations
-- **Threads API** for social media feed
-- **LinkedIn API** for professional updates
 - **EmailJS** for contact form submissions
 
 ## 📁 Project Structure
@@ -68,8 +66,6 @@ A modern, dynamic portfolio website showcasing my work as a Software Developer a
 - Node.js (v16 or higher)
 - npm or yarn
 - Firebase account
-- Threads API access token
-- LinkedIn API credentials (optional)
 
 ### Local Development
 
@@ -100,8 +96,6 @@ A modern, dynamic portfolio website showcasing my work as a Software Developer a
    VITE_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
    VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
    VITE_FIREBASE_APP_ID=your_app_id
-   VITE_THREADS_ACCESS_TOKEN=your_threads_access_token
-   VITE_LINKEDIN_ACCESS_TOKEN=your_linkedin_access_token
    ```
 
 5. **Start development server**
@@ -113,37 +107,6 @@ A modern, dynamic portfolio website showcasing my work as a Software Developer a
    ```bash
    npm run build
    ```
-
-## 🔑 API Configuration
-
-### Threads API Setup
-
-1. **Get Access Token**
-   - Visit [Threads API Documentation](https://developers.facebook.com/docs/threads)
-   - Create a Threads app and get your access token
-   - Add the token to your environment variables
-
-2. **API Endpoints Used**
-   ```
-   GET https://graph.threads.net/v1.0/me/threads
-   ```
-
-3. **Required Fields**
-   - `id`, `media_product_type`, `media_type`, `media_url`
-   - `permalink`, `owner`, `username`, `text`, `timestamp`
-   - `shortcode`, `thumbnail_url`, `is_quote_post`
-
-### LinkedIn API Setup (Optional)
-
-1. **Create LinkedIn App**
-   - Go to [LinkedIn Developer Portal](https://developer.linkedin.com)
-   - Create a new app and get your credentials
-   - Request access to LinkedIn Share API
-
-2. **Configure Permissions**
-   - `r_liteprofile` - Basic profile info
-   - `r_emailaddress` - Email address
-   - `w_member_social` - Share content
 
 ## 🚀 Deployment
 
@@ -181,9 +144,8 @@ A modern, dynamic portfolio website showcasing my work as a Software Developer a
 - **Gallery**: Images stored in Firebase Storage
 
 ### Social Media Integration
-- **Threads Feed**: Real-time posts from Threads API
-- **LinkedIn Updates**: Professional posts and articles
-- **Instagram**: Photography showcase (manual curation)
+- **LinkedIn**: Professional profile
+- **Instagram**: Photography profile
 
 ### Performance Features
 - **Lazy Loading**: Images and content load on demand
@@ -269,7 +231,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Mrinmoy Sonowal**
 - **Email**: mrinmoy.mly.sonowal@gmail.com
 - **LinkedIn**: [linkedin.com/in/mrinmoys](https://uk.linkedin.com/in/mrinmoys)
-- **Instagram**: [@mrinmoy_sonowal_](https://www.instagram.com/mrinmoy_sonowal_)
+- **Instagram**: [@mrinmoys.clicks](https://www.instagram.com/mrinmoys.clicks)
 - **GitHub**: [github.com/mrinmoysonowal](https://github.com/mrinmoysonowal)
 
 ## 🙏 Acknowledgments

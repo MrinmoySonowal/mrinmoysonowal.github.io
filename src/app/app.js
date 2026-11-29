@@ -1,7 +1,6 @@
 // Main application logic
 import { FirestoreService } from '../firebase/firestore.js';
 import { StorageService } from '../firebase/storage.js';
-import { SocialFeedManager } from '../social/socialFeed.js';
 import { ContactManager } from '../components/contact.js';
 import { SkillsManager } from '../components/skills.js';
 import { StatsManager } from '../components/stats.js';
@@ -9,14 +8,12 @@ import { StatsManager } from '../components/stats.js';
 export const initializeApp = async () => {
     try {
         // Initialize all managers
-        const socialFeed = new SocialFeedManager();
         const contactManager = new ContactManager();
         const skillsManager = new SkillsManager();
         const statsManager = new StatsManager();
         
         // Load initial data
         await Promise.all([
-            socialFeed.initialize(),
             skillsManager.initialize(),
             statsManager.initialize()
         ]);

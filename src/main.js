@@ -12,6 +12,9 @@ document.addEventListener('DOMContentLoaded', async () => {
         // Show loading screen
         loadingManager.show();
         
+        // Keep the page usable even if remote services are slow or unavailable.
+        setTimeout(() => loadingManager.hide(), 1500);
+
         // Initialize Firebase
         await initializeFirebase();
         
@@ -27,10 +30,6 @@ document.addEventListener('DOMContentLoaded', async () => {
         // Initialize main app functionality
         await initializeApp();
         
-        // Hide loading screen
-        setTimeout(() => {
-            loadingManager.hide();
-        }, 1500);
         
     } catch (error) {
         console.error('Error initializing application:', error);
