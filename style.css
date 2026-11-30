@@ -16,3 +16,5 @@
 .hero-actions{gap:.75rem 1.25rem}.hero-actions .button{gap:1rem}.hero-actions .text-link span{margin-left:.4rem}.hero-profile-link{display:inline-flex;align-items:center;min-height:44px;font-size:.8rem;font-weight:700;white-space:nowrap}.hero-profile-link:hover{color:#617b5d}
 /* Keep one primary action and treat the supporting links consistently. */
 .hero-actions{column-gap:1.25rem;row-gap:.5rem}.hero-profile-link{gap:.3rem;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:.3em;transition:color .2s,text-decoration-color .2s}.hero-profile-link:hover,.hero-profile-link:focus-visible{text-decoration-color:currentColor}.hero-profile-link span{font-weight:400}
+/* Use the same visible treatment for standalone text links throughout the page. */
+.hero-profile-link,.work-link,.text-link,.footer-links a{text-decoration:underline;text-decoration-color:currentColor;text-decoration-thickness:1px;text-underline-offset:.3em;border-bottom:0}.hero-profile-link:hover,.work-link:hover,.text-link:hover,.footer-links a:hover{text-decoration-thickness:2px}
