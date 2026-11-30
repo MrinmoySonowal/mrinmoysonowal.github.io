@@ -7,14 +7,19 @@ gsap.registerPlugin(ScrollTrigger);
 const motion = gsap.matchMedia();
 motion.add('(prefers-reduced-motion: no-preference)', () => {
     if (window.scrollY < 80) {
-        gsap.from('.hero-copy > *, .hero-visual', {
-            opacity: 0.55,
-            y: 12,
-            duration: 0.6,
-            stagger: 0.07,
-            ease: 'power2.out',
+        const hero = gsap.timeline({ defaults: { duration: 0.7, ease: 'power2.out' } });
+        hero.from('.hero-copy > *', {
+            opacity: 0.45,
+            y: 24,
+            stagger: 0.12,
             clearProps: 'opacity,transform'
-        });
+        }).from('.hero-visual', {
+            opacity: 0.5,
+            y: 14,
+            scale: 0.98,
+            duration: 0.85,
+            clearProps: 'opacity,transform'
+        }, 0.12);
     }
 
     gsap.utils.toArray('.work-item').forEach((item) => {
@@ -24,10 +29,10 @@ motion.add('(prefers-reduced-motion: no-preference)', () => {
             once: true,
             onEnter: () => {
                 // Never hide content before it reaches the viewport.
-                gsap.fromTo(item, { opacity: 0.75, y: 10 }, {
+                gsap.fromTo(item, { opacity: 0.5, y: 24 }, {
                     opacity: 1,
                     y: 0,
-                    duration: 0.5,
+                    duration: 0.7,
                     ease: 'power2.out',
                     clearProps: 'opacity,transform'
                 });
