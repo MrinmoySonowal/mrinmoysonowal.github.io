@@ -19,3 +19,4 @@
 /* Use the same visible treatment for standalone text links throughout the page. */
 .hero-profile-link,.work-link,.text-link,.footer-links a{text-decoration:underline;text-decoration-color:currentColor;text-decoration-thickness:1px;text-underline-offset:.3em;border-bottom:0}.hero-profile-link:hover,.work-link:hover,.text-link:hover,.footer-links a:hover{text-decoration-thickness:2px}
 .button-icon{width:1.2rem;height:1.2rem;flex:none}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.hero-actions .button span,.work-link span,.text-link span{display:inline-block;transition:transform .2s ease}.hero-actions .button:hover span{transform:translate(2px,2px)}.work-link:hover span,.text-link:hover span{transform:translate(2px,-2px)}}
