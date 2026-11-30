@@ -10,16 +10,7 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
-    sourcemap: true,
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          firebase: ['firebase/app', 'firebase/firestore', 'firebase/storage', 'firebase/analytics'],
-          animations: ['aos', 'gsap', 'typed.js'],
-          charts: ['chart.js']
-        }
-      }
-    }
+    sourcemap: true
   },
   server: {
     port: 3000,
