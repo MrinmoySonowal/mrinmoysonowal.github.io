@@ -28,6 +28,7 @@
 
 /* Personal background complements the introduction. */
 .hero-background{max-width:410px;margin-top:1rem;color:var(--muted);font-size:1rem}
+.work-item .work-label{font-size:.85rem;letter-spacing:.025em;line-height:1.5;color:#4c594f}
 /* The dissertation figure gives the research its own visual presence. */
 .research-item{grid-template-columns:3rem minmax(0,1fr) minmax(16rem,22rem)}
 .research-carousel{align-self:start;min-width:0}
